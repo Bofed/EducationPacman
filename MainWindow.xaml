@@ -1,0 +1,55 @@
+﻿<Window x:Class="EducationPacman.MainWindow"
+        x:Name="mainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EducationPacman"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="700" Width="1680">
+    <Grid>
+        <Label x:Name="ScoreCounter" Content="Your score = 0"
+               HorizontalAlignment="Right" VerticalAlignment="Top"
+               Margin="0,0,146,0" FontSize="20" FontWeight="Bold"/>
+        <Grid  x:Name="gameField" Margin="0,64,10,-6">
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"/>
+                <ColumnDefinition Width="88*"/>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+                <ColumnDefinition Width="88*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+        </Grid>
+    </Grid>
+</Window>
